@@ -8,6 +8,8 @@ Official TypeScript client for the [Socialinsider API](https://api-docs.socialin
 npm install @socialinsider/api-client
 ```
 
+If you want to use the Socialinsider API from another language or with a different client library, see the official API documentation at [https://api-docs.socialinsider.io/](https://api-docs.socialinsider.io/).
+
 ## Quick Start
 
 ```ts
