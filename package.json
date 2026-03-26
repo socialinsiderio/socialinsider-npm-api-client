@@ -1,6 +1,6 @@
 {
   "name": "@socialinsider/api-client",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "Official Socialinsider API client for Node.js and browsers",
   "license": "Apache-2.0",
   "type": "module",
